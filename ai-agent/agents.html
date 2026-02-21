@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AXION AI | Agent Catalog</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="gradient-mesh" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="logo" href="index.html">AXION<span>.ai</span></a>
+      <nav>
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link active" href="agents.html">Agents</a>
+        <a class="nav-link" href="technology.html">Technology</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </nav>
+      <button class="menu-btn" aria-label="Open Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </header>
+    <nav class="mobile-nav" id="mobile-nav">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link active" href="agents.html">Agents</a>
+      <a class="nav-link" href="technology.html">Technology</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+    </nav>
+
+    <main class="section page-top">
+      <section class="fade-up">
+        <p class="tag">2026 Agent Catalog</p>
+        <h1>Autonomous Agents for Every Workflow</h1>
+        <p class="section-sub" style="margin-top:0.75rem;">Choose from production-ready agents or build custom ones with our SDK. Each agent ships with built-in guardrails, memory, and observability.</p>
+      </section>
+
+      <!-- ═══ AGENT GRID ═══ -->
+      <section class="fade-up agent-grid">
+        <article class="agent-panel hover-lift">
+          <div class="agent-status"><span class="pulse-dot"></span> Live</div>
+          <h3>Research Agent Pro</h3>
+          <p>Deep multi-source synthesis with citation tracking, fact verification, and structured report generation.</p>
+          <ul><li>Best for: analysts &amp; strategists</li><li>Avg. task time: 12 seconds</li></ul>
+        </article>
+        <article class="agent-panel hover-lift">
+          <div class="agent-status"><span class="pulse-dot"></span> Live</div>
+          <h3>Code Agent X</h3>
+          <p>Full-stack development assistant — writes features, fixes bugs, generates tests, and opens PRs automatically.</p>
+          <ul><li>Best for: engineering teams</li><li>Languages: 40+</li></ul>
+        </article>
+        <article class="agent-panel hover-lift">
+          <div class="agent-status"><span class="pulse-dot"></span> Live</div>
+          <h3>Data Agent</h3>
+          <p>Natural language to SQL, pipeline orchestration, anomaly detection, and automated dashboard creation.</p>
+          <ul><li>Best for: data teams</li><li>Connectors: 120+</li></ul>
+        </article>
+        <article class="agent-panel hover-lift">
+          <div class="agent-status"><span class="pulse-dot"></span> Live</div>
+          <h3>Support Agent</h3>
+          <p>Handles L1–L3 tickets, escalates intelligently, and learns from resolution patterns to improve over time.</p>
+          <ul><li>Best for: customer success</li><li>Resolution rate: 87%</li></ul>
+        </article>
+        <article class="agent-panel hover-lift">
+          <div class="agent-status"><span class="pulse-dot beta"></span> Beta</div>
+          <h3>Legal Agent</h3>
+          <p>Contract review, clause extraction, risk flagging, and compliance check against regulatory frameworks.</p>
+          <ul><li>Best for: legal &amp; compliance</li><li>Jurisdictions: 30+</li></ul>
+        </article>
+        <article class="agent-panel hover-lift">
+          <div class="agent-status"><span class="pulse-dot beta"></span> Beta</div>
+          <h3>Creative Agent</h3>
+          <p>Long-form content, campaign copy, social posts, and brand-voice-aligned messaging at scale.</p>
+          <ul><li>Best for: marketing teams</li><li>Output formats: 15+</li></ul>
+        </article>
+      </section>
+
+      <!-- ═══ CAPABILITY MATRIX ═══ -->
+      <section class="fade-up capability-section">
+        <h2>Agent Capabilities at a Glance</h2>
+        <p class="section-sub">Every agent inherits AXION's core capabilities and adds domain-specific skills.</p>
+        <div class="comparison-table-wrap">
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th>Feature</th>
+                <th>Research</th>
+                <th>Code</th>
+                <th>Data</th>
+                <th>Support</th>
+                <th>Legal</th>
+                <th>Creative</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Multi-step reasoning</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+              <tr><td>Tool usage</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>Partial</td></tr>
+              <tr><td>Long-term memory</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>—</td><td>✓</td></tr>
+              <tr><td>Citation tracking</td><td>✓</td><td>—</td><td>—</td><td>—</td><td>✓</td><td>—</td></tr>
+              <tr><td>Code execution</td><td>—</td><td>✓</td><td>✓</td><td>—</td><td>—</td><td>—</td></tr>
+              <tr><td>Human-in-the-loop</td><td>Optional</td><td>Optional</td><td>Optional</td><td>Auto</td><td>Required</td><td>Optional</td></tr>
+              <tr><td>Avg. latency</td><td>12s</td><td>8s</td><td>5s</td><td>3s</td><td>15s</td><td>10s</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ═══ HOW AGENTS WORK ═══ -->
+      <section class="fade-up agent-how-section">
+        <h2>How an Agent Executes a Task</h2>
+        <div class="agent-flow">
+          <div class="agent-flow-step">
+            <div class="flow-num">1</div>
+            <div class="flow-content">
+              <h3>Receive Goal</h3>
+              <p>The agent receives a natural-language objective via API, SDK, or the AXION dashboard.</p>
+            </div>
+          </div>
+          <div class="agent-flow-arrow">→</div>
+          <div class="agent-flow-step">
+            <div class="flow-num">2</div>
+            <div class="flow-content">
+              <h3>Plan & Decompose</h3>
+              <p>The planner creates a DAG of sub-tasks, selects tools, and estimates resource requirements.</p>
+            </div>
+          </div>
+          <div class="agent-flow-arrow">→</div>
+          <div class="agent-flow-step">
+            <div class="flow-num">3</div>
+            <div class="flow-content">
+              <h3>Execute & Reflect</h3>
+              <p>Each sub-task runs in a sandbox. The agent evaluates outputs and self-corrects if needed.</p>
+            </div>
+          </div>
+          <div class="agent-flow-arrow">→</div>
+          <div class="agent-flow-step">
+            <div class="flow-num">4</div>
+            <div class="flow-content">
+              <h3>Deliver Results</h3>
+              <p>Structured output streams back with citations, confidence scores, and a full audit trail.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ PRICING ═══ -->
+      <section class="fade-up pricing-section">
+        <h2>Simple, Transparent Pricing</h2>
+        <p class="section-sub">Start free. Scale as you grow. No hidden costs.</p>
+        <div class="pricing-grid">
+          <div class="pricing-card hover-lift">
+            <div class="pricing-tier">Starter</div>
+            <div class="pricing-price">$0<span>/mo</span></div>
+            <ul class="pricing-features">
+              <li>1,000 executions/mo</li>
+              <li>2 agents</li>
+              <li>Community support</li>
+              <li>Standard models</li>
+              <li>Basic analytics</li>
+            </ul>
+            <a href="contact.html" class="btn outline" style="width:100%;margin-top:auto;">Get Started</a>
+          </div>
+          <div class="pricing-card pricing-featured hover-lift">
+            <div class="pricing-badge">Most Popular</div>
+            <div class="pricing-tier">Pro</div>
+            <div class="pricing-price">$99<span>/mo</span></div>
+            <ul class="pricing-features">
+              <li>50,000 executions/mo</li>
+              <li>Unlimited agents</li>
+              <li>Priority support</li>
+              <li>All models</li>
+              <li>Advanced analytics</li>
+              <li>Custom guardrails</li>
+            </ul>
+            <a href="contact.html" class="btn primary" style="width:100%;margin-top:auto;">Start Pro Trial</a>
+          </div>
+          <div class="pricing-card hover-lift">
+            <div class="pricing-tier">Enterprise</div>
+            <div class="pricing-price">Custom</div>
+            <ul class="pricing-features">
+              <li>Unlimited executions</li>
+              <li>Unlimited agents</li>
+              <li>Dedicated CSM</li>
+              <li>Custom models</li>
+              <li>SLA guarantee</li>
+              <li>On-prem option</li>
+              <li>SSO / SAML</li>
+            </ul>
+            <a href="contact.html" class="btn outline" style="width:100%;margin-top:auto;">Contact Sales</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ CTA ═══ -->
+      <section class="cta section fade-up">
+        <h2>Need a Custom Agent?</h2>
+        <p>Our solutions team can build and deploy bespoke agents tailored to your domain in under a week.</p>
+        <div class="cta-actions">
+          <a class="btn primary" href="contact.html">Talk to Solutions Team</a>
+          <a class="btn outline" href="technology.html">Read the Docs</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Need a custom agent? <a href="contact.html">Talk to our solutions team.</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

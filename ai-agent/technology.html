@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AXION AI | Core Technology</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="gradient-mesh" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="logo" href="index.html">AXION<span>.ai</span></a>
+      <nav>
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="agents.html">Agents</a>
+        <a class="nav-link active" href="technology.html">Technology</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </nav>
+      <button class="menu-btn" aria-label="Open Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </header>
+    <nav class="mobile-nav" id="mobile-nav">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="agents.html">Agents</a>
+      <a class="nav-link active" href="technology.html">Technology</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+    </nav>
+
+    <main class="section page-top">
+      <section class="fade-up">
+        <p class="tag">Under the Hood</p>
+        <h1>Architecture That Thinks</h1>
+        <p class="section-sub" style="margin-top:0.75rem;">AXION's agentic runtime is built from the ground up for multi-step reasoning, tool orchestration, and enterprise-grade reliability.</p>
+      </section>
+
+      <!-- ═══ TECH STACK ═══ -->
+      <section class="fade-up tech-stack">
+        <article class="tech-card hover-lift">
+          <div class="tech-icon-wrap">⚙️</div>
+          <h3>Agentic Runtime</h3>
+          <p>A DAG-based execution engine that orchestrates multi-step reasoning with parallel tool calls and backtracking.</p>
+        </article>
+        <article class="tech-card hover-lift">
+          <div class="tech-icon-wrap">🧬</div>
+          <h3>Adaptive Memory</h3>
+          <p>Long-term episodic and semantic memory layers let agents learn from past sessions and improve over time.</p>
+        </article>
+        <article class="tech-card hover-lift">
+          <div class="tech-icon-wrap">🛡️</div>
+          <h3>Guardrail Engine</h3>
+          <p>Policy-driven safety filters, output validation, and human-in-the-loop checkpoints at configurable thresholds.</p>
+        </article>
+      </section>
+
+      <!-- ═══ MODEL AGNOSTIC ═══ -->
+      <section class="fade-up split-section">
+        <div class="split-text">
+          <h2>Model-Agnostic by Design</h2>
+          <p>AXION agents work with any foundation model — GPT, Claude, Gemini, Llama, or your own fine-tuned checkpoints. Swap models without changing a single line of agent logic.</p>
+          <div class="tech-badges">
+            <span class="badge">OpenAI</span>
+            <span class="badge">Anthropic</span>
+            <span class="badge">Google</span>
+            <span class="badge">Meta</span>
+            <span class="badge">Mistral</span>
+            <span class="badge">Custom</span>
+          </div>
+        </div>
+        <div class="split-visual">
+          <div class="node-graph" aria-hidden="true">
+            <div class="node node-1"></div>
+            <div class="node node-2"></div>
+            <div class="node node-3"></div>
+            <div class="node node-4"></div>
+            <div class="node node-5"></div>
+            <svg class="node-lines" viewBox="0 0 300 250">
+              <defs>
+                <linearGradient id="line-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#34d399" />
+                  <stop offset="100%" stop-color="#22d3ee" />
+                </linearGradient>
+              </defs>
+              <line x1="75" y1="50" x2="150" y2="125" />
+              <line x1="225" y1="50" x2="150" y2="125" />
+              <line x1="150" y1="125" x2="75" y2="200" />
+              <line x1="150" y1="125" x2="225" y2="200" />
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ ARCHITECTURE ═══ -->
+      <section class="fade-up architecture-section">
+        <h2>System Architecture</h2>
+        <div class="arch-layers">
+          <div class="arch-layer">
+            <span class="layer-label">Application Layer</span>
+            <div class="layer-items">
+              <span>SDK</span><span>REST API</span><span>WebSocket</span><span>CLI</span><span>Dashboard</span>
+            </div>
+          </div>
+          <div class="arch-connector">↓</div>
+          <div class="arch-layer">
+            <span class="layer-label">Agent Orchestration</span>
+            <div class="layer-items">
+              <span>Planner</span><span>Executor</span><span>Memory</span><span>Guardrails</span><span>Router</span>
+            </div>
+          </div>
+          <div class="arch-connector">↓</div>
+          <div class="arch-layer">
+            <span class="layer-label">Tool Layer</span>
+            <div class="layer-items">
+              <span>Search</span><span>Code Exec</span><span>SQL</span><span>Browser</span><span>APIs</span><span>File I/O</span>
+            </div>
+          </div>
+          <div class="arch-connector">↓</div>
+          <div class="arch-layer">
+            <span class="layer-label">Model Layer</span>
+            <div class="layer-items">
+              <span>GPT-5</span><span>Claude</span><span>Gemini</span><span>Llama</span><span>Custom LLMs</span>
+            </div>
+          </div>
+          <div class="arch-connector">↓</div>
+          <div class="arch-layer">
+            <span class="layer-label">Infrastructure</span>
+            <div class="layer-items">
+              <span>Edge Nodes</span><span>GPU Clusters</span><span>Vector DB</span><span>Object Store</span><span>CDN</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ PERFORMANCE BENCHMARKS ═══ -->
+      <section class="fade-up benchmark-section">
+        <h2>Performance Benchmarks</h2>
+        <p class="section-sub">Measured on real-world enterprise workloads. Updated quarterly.</p>
+        <div class="benchmark-grid">
+          <div class="benchmark-card hover-lift">
+            <div class="benchmark-bar">
+              <div class="benchmark-fill" style="--fill: 94%;" data-value="94%"></div>
+            </div>
+            <h3>Task Accuracy</h3>
+            <p>End-to-end success rate on SWE-Bench, HumanEval, and custom enterprise benchmarks.</p>
+          </div>
+          <div class="benchmark-card hover-lift">
+            <div class="benchmark-bar">
+              <div class="benchmark-fill" style="--fill: 99.7%;" data-value="99.7%"></div>
+            </div>
+            <h3>Uptime</h3>
+            <p>Guaranteed by multi-region active-active deployment with automatic failover.</p>
+          </div>
+          <div class="benchmark-card hover-lift">
+            <div class="benchmark-bar">
+              <div class="benchmark-fill" style="--fill: 87%;" data-value="87%"></div>
+            </div>
+            <h3>First-Pass Resolution</h3>
+            <p>Support tickets resolved without escalation on first agent interaction.</p>
+          </div>
+          <div class="benchmark-card hover-lift">
+            <div class="benchmark-bar">
+              <div class="benchmark-fill" style="--fill: 78%;" data-value="78ms"></div>
+            </div>
+            <h3>P50 Latency</h3>
+            <p>Median time-to-first-token across all agent types on the global edge network.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ SECURITY ═══ -->
+      <section class="fade-up security-section">
+        <div class="split-section">
+          <div class="split-text">
+            <p class="tag">Security & Compliance</p>
+            <h2>Enterprise-Grade by Default</h2>
+            <p>Every layer of the AXION stack is designed for zero-trust environments. From encrypted data channels to audit-ready logging, security is never an afterthought.</p>
+            <div class="security-badges">
+              <div class="sec-badge">
+                <div class="sec-icon">🔐</div>
+                <div><strong>SOC 2 Type II</strong><p>Audited annually by independent firms</p></div>
+              </div>
+              <div class="sec-badge">
+                <div class="sec-icon">🏥</div>
+                <div><strong>HIPAA Eligible</strong><p>BAA available for healthcare workloads</p></div>
+              </div>
+              <div class="sec-badge">
+                <div class="sec-icon">🇪🇺</div>
+                <div><strong>GDPR Compliant</strong><p>Data residency across 12 regions</p></div>
+              </div>
+              <div class="sec-badge">
+                <div class="sec-icon">🔑</div>
+                <div><strong>SSO / SAML</strong><p>Okta, Azure AD, Google Workspace</p></div>
+              </div>
+            </div>
+          </div>
+          <div class="split-visual">
+            <div class="security-visual">
+              <div class="shield-ring ring-1"></div>
+              <div class="shield-ring ring-2"></div>
+              <div class="shield-ring ring-3"></div>
+              <div class="shield-core">🛡️</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ ROADMAP ═══ -->
+      <section class="fade-up roadmap-section">
+        <h2>Product Roadmap</h2>
+        <p class="section-sub">A glimpse at what's coming next.</p>
+        <div class="roadmap-timeline">
+          <div class="roadmap-item completed-item">
+            <div class="roadmap-marker"></div>
+            <div class="roadmap-content">
+              <span class="roadmap-date">Q1 2026</span>
+              <h3>Multi-Agent Orchestration</h3>
+              <p>Agents that delegate to other agents — research hands off to code, code hands off to testing.</p>
+            </div>
+          </div>
+          <div class="roadmap-item completed-item">
+            <div class="roadmap-marker"></div>
+            <div class="roadmap-content">
+              <span class="roadmap-date">Q2 2026</span>
+              <h3>Visual Workflow Builder</h3>
+              <p>Drag-and-drop agent pipeline designer with live preview and one-click deployment.</p>
+            </div>
+          </div>
+          <div class="roadmap-item active-item">
+            <div class="roadmap-marker"></div>
+            <div class="roadmap-content">
+              <span class="roadmap-date">Q3 2026</span>
+              <h3>Agent Marketplace</h3>
+              <p>Community-contributed agent templates, tools, and plugins with one-click install.</p>
+            </div>
+          </div>
+          <div class="roadmap-item">
+            <div class="roadmap-marker"></div>
+            <div class="roadmap-content">
+              <span class="roadmap-date">Q4 2026</span>
+              <h3>On-Device Agents</h3>
+              <p>Lightweight agents that run locally on edge devices for latency-sensitive and offline workloads.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ OPEN SOURCE ═══ -->
+      <section class="fade-up open-source-section">
+        <h2>Open Source Contributions</h2>
+        <p class="section-sub">We believe in building in the open. Core components are MIT-licensed.</p>
+        <div class="oss-grid">
+          <div class="oss-card hover-lift">
+            <h3>axion-sdk</h3>
+            <p>TypeScript/Python SDK for building, deploying, and managing agents.</p>
+            <div class="oss-meta"><span>⭐ 12.4k</span><span>MIT</span><span>TypeScript</span></div>
+          </div>
+          <div class="oss-card hover-lift">
+            <h3>guardrail-engine</h3>
+            <p>Configurable safety filters and output validation rules for LLM applications.</p>
+            <div class="oss-meta"><span>⭐ 8.1k</span><span>MIT</span><span>Python</span></div>
+          </div>
+          <div class="oss-card hover-lift">
+            <h3>agent-memory</h3>
+            <p>Episodic and semantic memory layer with vector search and context retrieval.</p>
+            <div class="oss-meta"><span>⭐ 5.7k</span><span>Apache 2.0</span><span>Rust</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ CTA ═══ -->
+      <section class="cta section fade-up">
+        <h2>Want the Full Architecture Whitepaper?</h2>
+        <p>Deep dive into our runtime, memory model, guardrails, and benchmarking methodology.</p>
+        <div class="cta-actions">
+          <a class="btn primary" href="contact.html">Request Access</a>
+          <a class="btn outline" href="agents.html">Explore Agents</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Read the full architecture whitepaper — <a href="contact.html">request access</a>.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

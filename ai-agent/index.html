@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AXION AI — Autonomous Agent Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="gradient-mesh" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="logo" href="index.html">AXION<span>.ai</span></a>
+      <nav>
+        <a class="nav-link active" href="index.html">Home</a>
+        <a class="nav-link" href="agents.html">Agents</a>
+        <a class="nav-link" href="technology.html">Technology</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </nav>
+      <button class="menu-btn" aria-label="Open Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </header>
+
+    <nav class="mobile-nav" id="mobile-nav">
+      <a class="nav-link active" href="index.html">Home</a>
+      <a class="nav-link" href="agents.html">Agents</a>
+      <a class="nav-link" href="technology.html">Technology</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+    </nav>
+
+    <main>
+      <!-- ═══ HERO ═══ -->
+      <section class="hero section fade-up">
+        <div class="hero-orb" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="tag">Next-Gen Autonomous Intelligence</p>
+          <h1>Build, Deploy & Scale <span class="glitch" data-text="AI Agents">AI Agents</span></h1>
+          <p>
+            AXION provides enterprise-grade autonomous agents that reason, plan,
+            and execute complex workflows — so your team can focus on what matters.
+          </p>
+          <div class="hero-actions">
+            <a href="agents.html" class="btn primary">Explore Agents</a>
+            <a href="contact.html" class="btn outline">Book a Demo</a>
+          </div>
+          <div class="hero-trust">
+            <span class="hero-trust-label">Trusted by</span>
+            <div class="hero-logos">
+              <span class="logo-pill">Stripe</span>
+              <span class="logo-pill">Shopify</span>
+              <span class="logo-pill">Notion</span>
+              <span class="logo-pill">Vercel</span>
+              <span class="logo-pill">Linear</span>
+            </div>
+          </div>
+        </div>
+        <div class="terminal-window" aria-hidden="true">
+          <div class="terminal-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="terminal-title">axion-cli</span>
+          </div>
+          <div class="terminal-body">
+            <p><span class="prompt">$</span> <span class="typed-line" data-text="axion deploy --agent research-v3"></span></p>
+            <p class="terminal-output">⠋ Initialising agent graph…</p>
+            <p class="terminal-output">✔ Connected to knowledge base (2.4M docs)</p>
+            <p class="terminal-output">✔ Tool-chain loaded: search · browse · code · sql</p>
+            <p class="terminal-output success">🚀 Agent <strong>research-v3</strong> live on endpoint /v1/agents/r3</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ LOGO MARQUEE ═══ -->
+      <section class="logo-marquee-section section fade-up">
+        <p class="marquee-label">Powering workflows at the world's best companies</p>
+        <div class="marquee-track">
+          <div class="marquee-inner">
+            <span>Goldman Sachs</span><span>Deloitte</span><span>Spotify</span><span>Uber</span><span>Airbnb</span><span>Figma</span><span>Slack</span><span>Atlassian</span><span>Databricks</span><span>Snowflake</span>
+            <span>Goldman Sachs</span><span>Deloitte</span><span>Spotify</span><span>Uber</span><span>Airbnb</span><span>Figma</span><span>Slack</span><span>Atlassian</span><span>Databricks</span><span>Snowflake</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ CORE AGENTS ═══ -->
+      <section id="agents" class="products section fade-up">
+        <h2>Core Agent Suite</h2>
+        <p class="section-sub">Pre-built intelligent agents ready to deploy in minutes.</p>
+        <div class="grid">
+          <article class="card hover-lift">
+            <div class="card-icon">🔍</div>
+            <h3>Research Agent</h3>
+            <p>Autonomously gathers, cross-references, and synthesises data from thousands of sources in seconds.</p>
+            <span class="card-tag">Most Popular</span>
+          </article>
+          <article class="card hover-lift">
+            <div class="card-icon">💻</div>
+            <h3>Code Agent</h3>
+            <p>Writes, reviews, and refactors production code. Supports 40+ languages and CI/CD integration.</p>
+            <span class="card-tag">Developer</span>
+          </article>
+          <article class="card hover-lift">
+            <div class="card-icon">📊</div>
+            <h3>Analytics Agent</h3>
+            <p>Queries databases, builds dashboards, and delivers plain-language insights on demand.</p>
+            <span class="card-tag">Enterprise</span>
+          </article>
+        </div>
+      </section>
+
+      <!-- ═══ SCROLL OVERLAY STACK ═══ -->
+      <section class="overlay-stack section">
+        <div class="overlay-panel overlay-panel-1 fade-up" data-overlay>
+          <div class="overlay-inner">
+            <div class="overlay-badge">01 / Intelligence</div>
+            <h2>Agents That Reason Like Experts</h2>
+            <p>AXION agents don't just follow scripts — they decompose ambiguous goals, evaluate multiple approaches, and self-correct when results deviate. Multi-hop reasoning chains let a single agent replace entire analyst teams.</p>
+            <div class="overlay-stats">
+              <div class="overlay-stat"><strong>94%</strong><span>Task accuracy</span></div>
+              <div class="overlay-stat"><strong>12s</strong><span>Avg. resolve time</span></div>
+              <div class="overlay-stat"><strong>6</strong><span>Reasoning hops</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="overlay-panel overlay-panel-2 fade-up" data-overlay>
+          <div class="overlay-inner">
+            <div class="overlay-badge">02 / Integration</div>
+            <h2>One Platform, Every Tool</h2>
+            <p>Connect to 200+ data sources, APIs, and SaaS tools out of the box. Agents orchestrate Slack, Jira, GitHub, Salesforce, SQL databases, and custom endpoints in a single workflow — no middleware required.</p>
+            <div class="overlay-integrations">
+              <span class="int-pill">Slack</span><span class="int-pill">Jira</span><span class="int-pill">GitHub</span><span class="int-pill">Salesforce</span><span class="int-pill">PostgreSQL</span><span class="int-pill">S3</span><span class="int-pill">BigQuery</span><span class="int-pill">HubSpot</span>
+            </div>
+          </div>
+        </div>
+        <div class="overlay-panel overlay-panel-3 fade-up" data-overlay>
+          <div class="overlay-inner">
+            <div class="overlay-badge">03 / Observability</div>
+            <h2>Full Transparency, Zero Black Boxes</h2>
+            <p>Every agent decision is logged, traceable, and replayable. Real-time streaming shows the agent's chain-of-thought as it works. Audit trails satisfy SOC 2, HIPAA, and GDPR requirements out of the box.</p>
+            <div class="overlay-visual">
+              <div class="trace-line"><span class="trace-dot"></span><span class="trace-label">Plan generated</span><span class="trace-time">0ms</span></div>
+              <div class="trace-line"><span class="trace-dot"></span><span class="trace-label">Tool: search_knowledge_base</span><span class="trace-time">240ms</span></div>
+              <div class="trace-line"><span class="trace-dot"></span><span class="trace-label">Tool: query_database</span><span class="trace-time">580ms</span></div>
+              <div class="trace-line"><span class="trace-dot"></span><span class="trace-label">Self-correction applied</span><span class="trace-time">820ms</span></div>
+              <div class="trace-line active"><span class="trace-dot"></span><span class="trace-label">Result delivered</span><span class="trace-time">1.2s</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ METRICS ═══ -->
+      <section class="metrics section fade-up">
+        <div class="metric">
+          <h3 data-count="500">0</h3>
+          <p>Enterprise deployments</p>
+        </div>
+        <div class="metric">
+          <h3 data-count="99.7" data-suffix="%">0</h3>
+          <p>Uptime SLA</p>
+        </div>
+        <div class="metric">
+          <h3 data-count="10" data-suffix="x">0</h3>
+          <p>Faster than manual workflows</p>
+        </div>
+        <div class="metric">
+          <h3 data-count="2.4" data-suffix="M">0</h3>
+          <p>Documents indexed</p>
+        </div>
+        <div class="metric">
+          <h3 data-count="200" data-suffix="+">0</h3>
+          <p>Integrations</p>
+        </div>
+        <div class="metric">
+          <h3 data-count="60">0</h3>
+          <p>Edge nodes worldwide</p>
+        </div>
+      </section>
+
+      <!-- ═══ FEATURES ═══ -->
+      <section class="features section fade-up">
+        <h2>Why Teams Choose AXION</h2>
+        <p class="section-sub">Purpose-built infrastructure for autonomous agents at scale.</p>
+        <div class="features-grid">
+          <div class="feature-card hover-lift">
+            <div class="feature-icon">🧠</div>
+            <h3>Multi-Step Reasoning</h3>
+            <p>Chain-of-thought planning breaks complex goals into executable sub-tasks with self-correction loops.</p>
+          </div>
+          <div class="feature-card hover-lift">
+            <div class="feature-icon">🔗</div>
+            <h3>Tool Integration</h3>
+            <p>Agents call APIs, query DBs, browse the web, and execute code — all within a sandboxed environment.</p>
+          </div>
+          <div class="feature-card hover-lift">
+            <div class="feature-icon">🔒</div>
+            <h3>Enterprise Security</h3>
+            <p>SOC 2 Type II certified with role-based access, audit logs, and data residency controls.</p>
+          </div>
+          <div class="feature-card hover-lift">
+            <div class="feature-icon">⚡</div>
+            <h3>Real-Time Streaming</h3>
+            <p>Watch agents think step-by-step in real time. Intervene or redirect at any point in the workflow.</p>
+          </div>
+          <div class="feature-card hover-lift">
+            <div class="feature-icon">🌍</div>
+            <h3>Global Edge Network</h3>
+            <p>Agents deployed on 60+ edge nodes worldwide for sub-100ms response anywhere on the planet.</p>
+          </div>
+          <div class="feature-card hover-lift">
+            <div class="feature-icon">📈</div>
+            <h3>Auto-Scaling</h3>
+            <p>Handles 10 to 10 million concurrent sessions without configuration. Pay only for what you use.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ CODE DEMO ═══ -->
+      <section class="code-demo section fade-up">
+        <div class="code-demo-split">
+          <div class="code-demo-text">
+            <p class="tag">Developer Experience</p>
+            <h2>Ship Agents in 5 Lines of Code</h2>
+            <p>Our SDK abstracts away orchestration complexity. Define your agent's goal, tools, and guardrails — AXION handles the rest. Full TypeScript support with auto-completion and type safety.</p>
+            <ul class="code-feature-list">
+              <li><span class="check-icon">✓</span> TypeScript & Python SDKs</li>
+              <li><span class="check-icon">✓</span> Streaming & batch modes</li>
+              <li><span class="check-icon">✓</span> Built-in retry & fallback</li>
+              <li><span class="check-icon">✓</span> OpenTelemetry tracing</li>
+            </ul>
+            <a href="technology.html" class="btn outline" style="margin-top: 1.5rem;">View Documentation</a>
+          </div>
+          <div class="code-block-wrap">
+            <div class="terminal-window">
+              <div class="terminal-bar">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+                <span class="terminal-title">agent.ts</span>
+              </div>
+              <div class="terminal-body code-display">
+                <pre><code><span class="code-kw">import</span> { Agent } <span class="code-kw">from</span> <span class="code-str">'@axion/sdk'</span>;
+
+<span class="code-kw">const</span> researcher = <span class="code-kw">new</span> <span class="code-fn">Agent</span>({
+  <span class="code-prop">name</span>: <span class="code-str">'research-v3'</span>,
+  <span class="code-prop">model</span>: <span class="code-str">'claude-opus'</span>,
+  <span class="code-prop">tools</span>: [<span class="code-str">'search'</span>, <span class="code-str">'browse'</span>, <span class="code-str">'sql'</span>],
+  <span class="code-prop">guardrails</span>: {
+    <span class="code-prop">maxTokens</span>: <span class="code-num">50000</span>,
+    <span class="code-prop">requireCitations</span>: <span class="code-bool">true</span>,
+  }
+});
+
+<span class="code-kw">const</span> result = <span class="code-kw">await</span> researcher.<span class="code-fn">run</span>(
+  <span class="code-str">'Analyse Q4 revenue trends across APAC markets'</span>
+);
+
+console.<span class="code-fn">log</span>(result.report);</code></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ WORKFLOW ═══ -->
+      <section class="workflow section fade-up">
+        <h2>How It Works</h2>
+        <p class="section-sub">From intent to execution in three steps — fully observable, fully controllable.</p>
+        <div class="steps">
+          <div class="step">
+            <div class="step-num">01</div>
+            <h3>Define Intent</h3>
+            <p>Describe the goal in plain language or configure structured instructions via our SDK.</p>
+          </div>
+          <div class="step">
+            <div class="step-num">02</div>
+            <h3>Agent Plans</h3>
+            <p>The agent decomposes the task, selects tools, and creates an execution graph.</p>
+          </div>
+          <div class="step">
+            <div class="step-num">03</div>
+            <h3>Execute & Deliver</h3>
+            <p>Results stream back in real-time with full transparency into every decision made.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ USE CASES ═══ -->
+      <section class="use-cases section fade-up">
+        <h2>Built for Every Industry</h2>
+        <p class="section-sub">See how teams across sectors leverage AXION agents.</p>
+        <div class="use-case-grid">
+          <div class="use-case-card hover-lift">
+            <div class="use-case-icon">🏦</div>
+            <h3>Financial Services</h3>
+            <p>Automated due diligence, real-time market surveillance, and compliance documentation that updates itself.</p>
+            <span class="use-case-stat">↓ 73% review time</span>
+          </div>
+          <div class="use-case-card hover-lift">
+            <div class="use-case-icon">🏥</div>
+            <h3>Healthcare</h3>
+            <p>Clinical trial matching, literature review synthesis, and HIPAA-compliant patient data analysis across EMRs.</p>
+            <span class="use-case-stat">↑ 4x research speed</span>
+          </div>
+          <div class="use-case-card hover-lift">
+            <div class="use-case-icon">🛒</div>
+            <h3>E-Commerce</h3>
+            <p>Dynamic pricing agents, inventory forecasting, and personalised product discovery that learns from behaviour.</p>
+            <span class="use-case-stat">↑ 28% conversion</span>
+          </div>
+          <div class="use-case-card hover-lift">
+            <div class="use-case-icon">⚖️</div>
+            <h3>Legal</h3>
+            <p>Contract review at 500x speed, clause risk scoring, and multi-jurisdiction compliance verification.</p>
+            <span class="use-case-stat">↓ 85% manual effort</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ COMPARISON ═══ -->
+      <section class="comparison section fade-up">
+        <h2>AXION vs. The Alternatives</h2>
+        <p class="section-sub">Not all agent platforms are created equal.</p>
+        <div class="comparison-table-wrap">
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th>Capability</th>
+                <th class="highlight-col">AXION AI</th>
+                <th>DIY LangChain</th>
+                <th>Legacy RPA</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Multi-step reasoning</td><td class="highlight-col">✓</td><td>Partial</td><td>✗</td></tr>
+              <tr><td>Self-correction loops</td><td class="highlight-col">✓</td><td>Manual</td><td>✗</td></tr>
+              <tr><td>200+ integrations</td><td class="highlight-col">✓</td><td>Build yourself</td><td>Limited</td></tr>
+              <tr><td>Real-time streaming</td><td class="highlight-col">✓</td><td>✗</td><td>✗</td></tr>
+              <tr><td>SOC 2 + HIPAA</td><td class="highlight-col">✓</td><td>DIY</td><td>Varies</td></tr>
+              <tr><td>Zero-config auto-scale</td><td class="highlight-col">✓</td><td>✗</td><td>✗</td></tr>
+              <tr><td>Time to production</td><td class="highlight-col">Hours</td><td>Weeks</td><td>Months</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ═══ TESTIMONIALS ═══ -->
+      <section class="testimonials section fade-up">
+        <h2>Trusted by Industry Leaders</h2>
+        <div class="testimonials-grid">
+          <div class="testimonial-card hover-lift">
+            <p class="quote">"AXION's research agent replaced a 6-person analyst team. We get deeper insights in a fraction of the time."</p>
+            <div class="author">
+              <div class="author-avatar">SK</div>
+              <div><strong>Sarah Kim</strong><br><span>VP Data, Meridian Capital</span></div>
+            </div>
+          </div>
+          <div class="testimonial-card hover-lift">
+            <p class="quote">"Our engineering velocity doubled after deploying the code agent. It handles boilerplate and reviews PRs around the clock."</p>
+            <div class="author">
+              <div class="author-avatar">JR</div>
+              <div><strong>James Rivera</strong><br><span>CTO, CloudForge</span></div>
+            </div>
+          </div>
+          <div class="testimonial-card hover-lift">
+            <p class="quote">"The security model gave our compliance team full confidence. We were production-ready in under a week."</p>
+            <div class="author">
+              <div class="author-avatar">AL</div>
+              <div><strong>Anika Lindström</strong><br><span>CISO, NordBank</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ FAQ ═══ -->
+      <section class="faq section fade-up">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>How do AXION agents differ from simple chatbots?</summary>
+            <p>Unlike chatbots that respond to single prompts, AXION agents autonomously plan multi-step workflows, use external tools, and self-correct. They maintain state across interactions and can orchestrate complex tasks spanning multiple systems.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What foundation models do you support?</summary>
+            <p>AXION is model-agnostic. We support GPT-4o, Claude Opus, Gemini Pro, Llama 3, Mistral, and any custom fine-tuned model accessible via API. You can switch models per-agent without changing your workflow logic.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How long does it take to deploy an agent?</summary>
+            <p>Most teams go from zero to production in under a day. Our SDK handles orchestration, memory, guardrails, and tooling — you only define the agent's purpose and connect your data sources.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Is my data safe?</summary>
+            <p>Yes. AXION is SOC 2 Type II certified, HIPAA-eligible, and GDPR-compliant. All data is encrypted in transit and at rest. We offer data residency controls across 12 regions and never use your data for model training.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What does pricing look like?</summary>
+            <p>We offer usage-based pricing — you pay per agent execution. A generous free tier covers up to 1,000 executions/month. Enterprise plans include dedicated infrastructure, SLAs, and priority support. Contact sales for a custom quote.</p>
+          </details>
+        </div>
+      </section>
+
+      <!-- ═══ CTA ═══ -->
+      <section class="cta section fade-up">
+        <h2>Ready to Automate Your Workflows?</h2>
+        <p>Join 500+ companies already scaling with autonomous agents.</p>
+        <div class="cta-actions">
+          <a class="btn primary" href="contact.html">Get Started Free</a>
+          <a class="btn outline" href="agents.html">Explore Agent Catalog</a>
+        </div>
+        <div class="cta-note">No credit card required · Free tier includes 1,000 executions/mo</div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 AXION AI. Intelligence that works for you.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
